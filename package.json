@@ -17,15 +17,15 @@
     "react-router": "^7.7.1"
   },
   "devDependencies": {
-    "@eslint/js": "^9.35.0",
     "@react-router/dev": "^7.7.1",
     "@tailwindcss/vite": "^4.1.4",
     "@types/node": "^20",
     "@types/react": "^19.1.2",
     "@types/react-dom": "^19.1.2",
     "eslint": "^9.35.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
     "eslint-plugin-react": "^7.37.5",
-    "globals": "^16.3.0",
     "jiti": "^2.5.1",
     "prettier": "3.6.2",
     "tailwindcss": "^4.1.4",
